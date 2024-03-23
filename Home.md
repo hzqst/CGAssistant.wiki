@@ -4,8 +4,6 @@
 
 https://github.com/hzqst/CGAssistant/issues 
 
-或 群号 300303705
-
 ### 第一次使用请务必读完以下内容：
 
 如果你碰到问题建议先去`常见问题 FAQ`里查询，一般99%的问题在里面都能得到解答
