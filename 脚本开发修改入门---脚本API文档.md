@@ -366,6 +366,7 @@ cga.ENABLE_FLAG_BATTLE_POSITION = 101 人物战斗位置（前排后排）true�
   level : 物品等级
   type : 物品类型
   assessed : 是否已鉴定
+  assess_flags : 关于是否可出售、是否可鉴定的flags。(assess_flags & 1 == 1)时可以在商店出售，其他flags请自行摸索
 }
 ```
 
