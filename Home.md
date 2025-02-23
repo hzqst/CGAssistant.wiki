@@ -42,6 +42,6 @@ https://github.com/hzqst/CGAssistant/issues
 
 ### 系统需求
 
-Windows7 SP1、Windows 8、Windows 8.1 或 Windows 10
+Windows 7 SP1、Windows 8、Windows 8.1、Windows 10 或 Windows 11
 
-（不支持Windows Vista和Windows XP及以下版本）
+（不支持Windows Vista、Windows XP及以下版本）
